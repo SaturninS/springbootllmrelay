@@ -1,0 +1,7 @@
+.gradle/
+src/
+gradle/
+gradlew
+gradlew.bat
+build/
+!build/libs/

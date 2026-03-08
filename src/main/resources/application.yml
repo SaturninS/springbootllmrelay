@@ -1,0 +1,9 @@
+llm:
+  provider: ${LLM_PROVIDER:ollama}
+  base-url: ${LLM_BASE_URL:http://localhost:11434}
+  default-model: ${LLM_DEFAULT_MODEL:llama3}
+  default-temperature: 0.7
+  timeout-seconds: 30
+  openai:
+    api-key: ${OPENAI_API_KEY:}
+    base-url: ${OPENAI_BASE_URL:https://api.openai.com}

@@ -4,10 +4,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SpringbootllmrelayApplication {
-
+public class SpringbootllmchatbotApplication {
 	public static void main(String[] args) {
-		SpringApplication.run(SpringbootllmrelayApplication.class, args);
+		SpringApplication.run(SpringbootllmchatbotApplication.class, args);
 	}
 
 }
